@@ -1,0 +1,376 @@
+{
+  "last_updated": "2026-03-14 16:06:20",
+  "total_leads": 52,
+  "daily_stats": [
+    {
+      "date": "2026-03-10",
+      "count": 52,
+      "leads": [
+        {
+          "username": "jerogtr",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/jerogtr/",
+          "status": "Error",
+          "timestamp": "2026-03-10 21:20:16"
+        },
+        {
+          "username": "concon_spotter",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/concon_spotter/",
+          "status": "Error",
+          "timestamp": "2026-03-10 21:20:24"
+        },
+        {
+          "username": "automotoramassu",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/automotoramassu/",
+          "status": "Error",
+          "timestamp": "2026-03-10 21:20:30"
+        },
+        {
+          "username": "encierra",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/encierra/",
+          "status": "Error",
+          "timestamp": "2026-03-10 21:20:37"
+        },
+        {
+          "username": "automotrizrey",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/automotrizrey/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:20:43"
+        },
+        {
+          "username": "valparaisoinforma",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/valparaisoinforma/",
+          "status": "Error",
+          "timestamp": "2026-03-10 21:20:52"
+        },
+        {
+          "username": "autoahorroacymcl",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/autoahorroacymcl/",
+          "status": "Error",
+          "timestamp": "2026-03-10 21:20:58"
+        },
+        {
+          "username": "lucvss.arr",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/lucvss.arr/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:21:04"
+        },
+        {
+          "username": "epch_oficial",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/epch_oficial/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:21:11"
+        },
+        {
+          "username": "santa_agencia",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/santa_agencia/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:21:19"
+        },
+        {
+          "username": "hctuningstore",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/hctuningstore/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:21:24"
+        },
+        {
+          "username": "autobiografias.cl",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/autobiografias.cl/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:21:32"
+        },
+        {
+          "username": "ricardox_tdkol",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/ricardox_tdkol/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:21:40"
+        },
+        {
+          "username": "alertanoticiasvalparaiso",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/alertanoticiasvalparaiso/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:21:47"
+        },
+        {
+          "username": "neo__racing",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/neo__racing/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:21:55"
+        },
+        {
+          "username": "vinasantacruz",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/vinasantacruz/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:22:02"
+        },
+        {
+          "username": "diazfernandezautos",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/diazfernandezautos/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:22:10"
+        },
+        {
+          "username": "caav_region",
+          "source": "#autosvina Post",
+          "link": "https://www.instagram.com/caav_region/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:22:17"
+        },
+        {
+          "username": "lubricentro_polo",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/lubricentro_polo/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:22:53"
+        },
+        {
+          "username": "tini.garage",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/tini.garage/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:23:02"
+        },
+        {
+          "username": "sercarautos",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/sercarautos/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:23:08"
+        },
+        {
+          "username": "parabrisasmegabelloto",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/parabrisasmegabelloto/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:23:16"
+        },
+        {
+          "username": "marthita_valentina_vr",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/marthita_valentina_vr/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:23:24"
+        },
+        {
+          "username": "autodp.cl",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/autodp.cl/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:23:31"
+        },
+        {
+          "username": "ventastore_chile",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/ventastore_chile/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:23:38"
+        },
+        {
+          "username": "carwashklean",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/carwashklean/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:23:45"
+        },
+        {
+          "username": "tuvolante.cl",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/tuvolante.cl/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:23:53"
+        },
+        {
+          "username": "belialdetail",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/belialdetail/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:24:00"
+        },
+        {
+          "username": "garage16valpo",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/garage16valpo/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:24:16"
+        },
+        {
+          "username": "vehiculos_cia_seguro",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/vehiculos_cia_seguro/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:24:23"
+        },
+        {
+          "username": "autoscondiego",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/autoscondiego/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:24:31"
+        },
+        {
+          "username": "americars.stgo.oficial",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/americars.stgo.oficial/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:24:40"
+        },
+        {
+          "username": "auto_tapizvalpo",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/auto_tapizvalpo/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:24:45"
+        },
+        {
+          "username": "aura.cherryyy",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/aura.cherryyy/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:24:53"
+        },
+        {
+          "username": "bomberosvalparaisocerroarriba",
+          "source": "#autosvalparaiso Post",
+          "link": "https://www.instagram.com/bomberosvalparaisocerroarriba/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:25:00"
+        },
+        {
+          "username": "brillacarexpress_",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/brillacarexpress_/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:33:24"
+        },
+        {
+          "username": "_jbaccesorios_",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/_jbaccesorios_/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:33:33"
+        },
+        {
+          "username": "automotora_centellas",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/automotora_centellas/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:33:39"
+        },
+        {
+          "username": "chilecarspotter",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/chilecarspotter/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:33:55"
+        },
+        {
+          "username": "auto.mechanika",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/auto.mechanika/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:34:03"
+        },
+        {
+          "username": "aauto.clean",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/aauto.clean/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:34:11"
+        },
+        {
+          "username": "autobrillocarpainting",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/autobrillocarpainting/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:34:19"
+        },
+        {
+          "username": "jdcarservices23",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/jdcarservices23/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:34:26"
+        },
+        {
+          "username": "tsracingchile",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/tsracingchile/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:34:33"
+        },
+        {
+          "username": "lafotopituca",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/lafotopituca/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:34:39"
+        },
+        {
+          "username": "ramosautomotriz.cl",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/ramosautomotriz.cl/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:34:47"
+        },
+        {
+          "username": "automotora.margamarga",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/automotora.margamarga/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:34:55"
+        },
+        {
+          "username": "galery.vang_",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/galery.vang_/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:35:03"
+        },
+        {
+          "username": "clinicars.vregion",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/clinicars.vregion/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:35:08"
+        },
+        {
+          "username": "cadquilpue.oficial",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/cadquilpue.oficial/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:35:15"
+        },
+        {
+          "username": "autotapizsport",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/autotapizsport/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:35:22"
+        },
+        {
+          "username": "chatarrasalmendral",
+          "source": "#quilpueautos Post",
+          "link": "https://www.instagram.com/chatarrasalmendral/",
+          "status": "Followed",
+          "timestamp": "2026-03-10 21:35:29"
+        }
+      ]
+    }
+  ]
+}
