@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+ig_session/
+ig_follower_session/
+debug_*.png
+debug_*.html
+*.csv
+.DS_Store
